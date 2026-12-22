@@ -1,0 +1,17 @@
+{
+  "L": 2,
+  "filters": 8,
+  "k": 3,
+  "top_correct": 399,
+  "candidate_threshold": 393,
+  "validation_correct": 394,
+  "test_acc_cnn": 0.9725000262260437,
+  "num_params": 4009,
+  "train_acc": 0.9981250166893005,
+  "val_acc": 0.9850000143051147,
+  "epochs_run": 25,
+  "secs": 102.7850059580087,
+  "best_epoch": 20,
+  "val_loss": 0.047107938677072525,
+  "selected_history_val_loss": 0.047107938677072525
+}

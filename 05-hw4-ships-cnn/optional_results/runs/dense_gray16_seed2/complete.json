@@ -1,0 +1,68 @@
+{
+  "artifacts": {
+    "first_layer.npz": "3e73d5f232a9c7fbfd4ee7f4cec34ade63b06f2a2162fbc94ff14bda56f2972f",
+    "history.json": "78490f8570b76e7ab9413fed08d7a647a62038594b6f30b47b3d8685daedd908",
+    "restored.weights.h5": "da95e03ccbc3b38fa0a58c6ac89da4a72870cf01c2cc3274433645746fe8187f"
+  },
+  "context": {
+    "devices": [
+      "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+    ],
+    "engine_sha256": "5fe025dbb888086f282cf6a732d1c5e5b0311c30e7ea91aa4e74933d4261a229",
+    "inter_threads": 1,
+    "intra_threads": 4,
+    "keras": "3.9.2",
+    "numpy": "1.26.4",
+    "revision": "optional-cnn-v1",
+    "sklearn": "1.9.1",
+    "tensorflow": "2.16.2",
+    "training_labels_sha256": "da0d2c7fa378a085a5070331b01f24f444eb6e49c1776ca3bb3dd156add0198a",
+    "validation_labels_sha256": "f99e53a3c61c9f55a8b7f5d415cc098d406dd7c8c654b209486b8f986210896f"
+  },
+  "fingerprint": "69f733426ed2fe575d0f75bcf7eb3e30ed2c4976870cb0b01c836b0010017647",
+  "row": {
+    "best_epoch": 30,
+    "condition": "grayscale_per_pixel",
+    "epochs_run": 30,
+    "fingerprint": "69f733426ed2fe575d0f75bcf7eb3e30ed2c4976870cb0b01c836b0010017647",
+    "initial_val_acc": 0.465,
+    "kind": "dense",
+    "name": "dense_gray16",
+    "num_params": 102433,
+    "secs": 4.738122666996787,
+    "seed": 2,
+    "train_acc": 0.9750000238418579,
+    "train_loss": 0.07066814601421356,
+    "val_acc": 0.9449999928474426,
+    "val_correct": 378,
+    "val_loss": 0.2091090828180313,
+    "wall_secs": 5.088414457990439
+  },
+  "spec": {
+    "batch_size": 64,
+    "blocks": [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "condition": "grayscale_per_pixel",
+    "early_stopping": false,
+    "filters": 8,
+    "input_shape": [
+      6400
+    ],
+    "kind": "dense",
+    "learning_rate": 0.001,
+    "max_epochs": 30,
+    "min_delta": 0.001,
+    "name": "dense_gray16",
+    "patience": 5,
+    "seed": 2,
+    "shuffle": true,
+    "train_inputs_sha256": "d1e462fa84b64e84a8ccc58ba8db3f42b65a71984bf4ef44a61f85c9a756b8e6",
+    "val_inputs_sha256": "e6cef7815873f0fe9539c88446679475fe574cf1457173bb9c48338c5cd643aa"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "devices": [
+    "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+  ],
+  "engine_sha256": "5fe025dbb888086f282cf6a732d1c5e5b0311c30e7ea91aa4e74933d4261a229",
+  "inter_threads": 1,
+  "intra_threads": 4,
+  "keras": "3.9.2",
+  "numpy": "1.26.4",
+  "revision": "optional-cnn-v1",
+  "sklearn": "1.9.1",
+  "tensorflow": "2.16.2",
+  "training_labels_sha256": "da0d2c7fa378a085a5070331b01f24f444eb6e49c1776ca3bb3dd156add0198a",
+  "validation_labels_sha256": "f99e53a3c61c9f55a8b7f5d415cc098d406dd7c8c654b209486b8f986210896f"
+}

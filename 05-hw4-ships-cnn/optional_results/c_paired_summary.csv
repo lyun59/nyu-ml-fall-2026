@@ -1,0 +1,4 @@
+comparison,mean_pp,sample_std_pp,n_seeds
+depth2_minus_depth1_pp,1.5000025431315105,1.8874599667286098,3
+depth3_minus_depth2_pp,1.0833342870076497,2.1262264966334357,3
+rf_B_minus_A_pp,0,0.43301228893912685,3

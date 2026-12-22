@@ -1,0 +1,12 @@
+# Ships dataset (344 MB, over GitHub's file limit): download separately, see README
+shipsnet.json
+
+# Course files the final project needs at run time: copy from the course repository, see README
+07-final-stock-prediction/Data/
+07-final-stock-prediction/evaluate_strategy.py
+07-final-stock-prediction/submission_summary.py
+
+# OS, Python and Jupyter clutter
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/

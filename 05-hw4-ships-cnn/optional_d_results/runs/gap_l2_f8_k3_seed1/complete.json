@@ -1,0 +1,60 @@
+{
+  "artifacts": {
+    "history.json": "30b6cd5ae577d084abda08ab701d371f23205630c23a01470c65c4b2e022d696",
+    "restored.weights.h5": "dbedfa3f4cebe7077d7d16ed7b98524f41159997fc75ccca92f49209c6f8fe16"
+  },
+  "context": {
+    "base_context": {
+      "devices": [
+        "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+      ],
+      "engine_sha256": "5fe025dbb888086f282cf6a732d1c5e5b0311c30e7ea91aa4e74933d4261a229",
+      "inter_threads": 1,
+      "intra_threads": 4,
+      "keras": "3.9.2",
+      "numpy": "1.26.4",
+      "revision": "optional-cnn-v1",
+      "sklearn": "1.9.1",
+      "tensorflow": "2.16.2",
+      "training_labels_sha256": "da0d2c7fa378a085a5070331b01f24f444eb6e49c1776ca3bb3dd156add0198a",
+      "validation_labels_sha256": "f99e53a3c61c9f55a8b7f5d415cc098d406dd7c8c654b209486b8f986210896f"
+    },
+    "engine_sha256": "c1658ffd0dbfdab23ffed19783bb05826fcec3eba4c3fa5b66c363ae6a56620f",
+    "train_inputs_sha256": "e5ff71cde0d1501308162cfcd0a3a6879903999b2335d5fb2e4a54030704bb1e",
+    "val_inputs_sha256": "27d052a821def8aae00f4fbfa83db82ed6db3bec32f327a8f3cc8b10894b7523"
+  },
+  "fingerprint": "4a3fcd0e864fa34522bece80d4ef1b9a27f74e65e037b1cbb4fed2641a7f715c",
+  "row": {
+    "best_epoch": 40,
+    "epochs_run": 40,
+    "fingerprint": "4a3fcd0e864fa34522bece80d4ef1b9a27f74e65e037b1cbb4fed2641a7f715c",
+    "head": "gap",
+    "name": "gap_l2_f8_k3",
+    "num_params": 817,
+    "secs": 190.20067608301179,
+    "seed": 1,
+    "val_acc": 0.7799999713897705,
+    "val_correct": 312,
+    "val_loss": 0.45222213864326477
+  },
+  "spec": {
+    "batch_size": 64,
+    "blocks": [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "filters": 8,
+    "head": "gap",
+    "learning_rate": 0.001,
+    "max_epochs": 40,
+    "min_delta": 0.001,
+    "name": "gap_l2_f8_k3",
+    "patience": 5,
+    "seed": 1,
+    "shuffle": true
+  }
+}

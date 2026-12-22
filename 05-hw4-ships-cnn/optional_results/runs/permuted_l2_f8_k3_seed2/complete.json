@@ -1,0 +1,70 @@
+{
+  "artifacts": {
+    "first_layer.npz": "fe80eec08c82ba7e95f5891dff52282d32a5f98a512ba24ef413b3aebe48d56f",
+    "history.json": "60f4a69fd7d09a9a03e99b587c5ca4fe892b05c748eeb86c63b495b4cf55cad0",
+    "restored.weights.h5": "9fed7381bf90a5026d49d4c52b7521ce4722903f44a74e970201417deb96b560"
+  },
+  "context": {
+    "devices": [
+      "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+    ],
+    "engine_sha256": "5fe025dbb888086f282cf6a732d1c5e5b0311c30e7ea91aa4e74933d4261a229",
+    "inter_threads": 1,
+    "intra_threads": 4,
+    "keras": "3.9.2",
+    "numpy": "1.26.4",
+    "revision": "optional-cnn-v1",
+    "sklearn": "1.9.1",
+    "tensorflow": "2.16.2",
+    "training_labels_sha256": "da0d2c7fa378a085a5070331b01f24f444eb6e49c1776ca3bb3dd156add0198a",
+    "validation_labels_sha256": "f99e53a3c61c9f55a8b7f5d415cc098d406dd7c8c654b209486b8f986210896f"
+  },
+  "fingerprint": "9c5277bc8aafd090c86a3bba463e9af686908bf1fc3693c2cfed0dd286c29743",
+  "row": {
+    "best_epoch": 18,
+    "condition": "Fixed spatial permutation: np.random.default_rng(123), shared RGB positions",
+    "epochs_run": 23,
+    "fingerprint": "9c5277bc8aafd090c86a3bba463e9af686908bf1fc3693c2cfed0dd286c29743",
+    "initial_val_acc": 0.7475,
+    "kind": "cnn",
+    "name": "permuted_l2_f8_k3",
+    "num_params": 4009,
+    "secs": 83.81192295899382,
+    "seed": 2,
+    "train_acc": 0.9990624785423279,
+    "train_loss": 0.009721772745251656,
+    "val_acc": 0.9825000166893005,
+    "val_correct": 393,
+    "val_loss": 0.05991584435105324,
+    "wall_secs": 85.60648212498927
+  },
+  "spec": {
+    "batch_size": 64,
+    "blocks": [
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "condition": "Fixed spatial permutation: np.random.default_rng(123), shared RGB positions",
+    "early_stopping": true,
+    "filters": 8,
+    "input_shape": [
+      80,
+      80,
+      3
+    ],
+    "kind": "cnn",
+    "learning_rate": 0.001,
+    "max_epochs": 40,
+    "min_delta": 0.001,
+    "name": "permuted_l2_f8_k3",
+    "patience": 5,
+    "seed": 2,
+    "shuffle": true,
+    "train_inputs_sha256": "a359728128fff62b752376136f613b9f4ace98e61d9e9ddaacbde28a72d477ba",
+    "val_inputs_sha256": "0214895473d7413e70d8909dede4c8953e63bb46f3252b4b38597c05555555d0"
+  }
+}
